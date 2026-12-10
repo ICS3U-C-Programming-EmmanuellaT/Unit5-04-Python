@@ -17,7 +17,7 @@ def calculate(sign_char, first_number, second_number):
     elif sign_char == "/":
         return first_number / second_number
     elif sign_char == "**":
-        return first_number**second_number
+        return first_number ** second_number
     elif sign_char == "%":
         return first_number % second_number
     else:
